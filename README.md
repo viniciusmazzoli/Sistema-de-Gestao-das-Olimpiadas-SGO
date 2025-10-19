@@ -9,16 +9,16 @@ Sistema para gerenciamento das Olimpíadas, com controle de competições, atlet
 ## 🧩 Diagramas
 
 ### Diagrama de Caso de Uso
-<img src="imagens/diagrama-de-caso-de-uso.png" width="500px"/>
+<img src="imagens/caso_de_uso.png" width="500px"/>
 
 ### Diagrama de Classes e Pacotes
-<img src="imagens/diagrama-de-classes.png" width="500px"/>
+<img src="imagens/diagrama_de_classes.png" width="500px"/>
 
 ### Diagrama de Componentes
-<img src="imagens/diagrama-de-componentes.png" width="500px"/>
+<img src="imagens/diagrama_de_componentes.png" width="500px"/>
 
 ### Diagrama de Implantação
-<img src="imagens/diagrama-de-implantacao.png" width="500px"/>
+<img src="imagens/diagrama_de_implantacao.png" width="500px"/>
 
 ---
 
